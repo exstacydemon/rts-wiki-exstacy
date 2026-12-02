@@ -100,5 +100,33 @@ Following these steps should bring you to the local account creation screen. (Se
 ![win11-local-acc.webp](../../../assets/install-11/win11-local-acc.webp)
 
 
-From there, you can continue through the OOBE process and setup Windows with a local account.  
+From there, you can continue through the OOBE process and setup Windows with a local account. 
 
+## Installing network drivers
+Now that windows is successfully set up, you're likely missing networking drivers still. Don't worry, there's a few ways to get them! 
+
+### Ethernet
+If you have access to ethernet, this is the easiest option. Once connected, just run Windows Update or visit your motherboards driver page to install the drivers.
+
+### USB drive
+In the event ethernet is unavailable, you can use a USB drive to get the drivers to your main PC instead.
+
+**1. Finding motherboard model**
+
+If you already know your motherboard model/device name, you can skip this step.\
+Otherwise, press the Windows key + R to open the `Run` dialog. Then type `msinfo32` and press enter. Once it loads, look at `BaseBoard Product` to find the motherboard model on desktop. For laptops, OEMs and mini PCs, look at `System Model` to find the device name.
+
+![11-bypass-moboid.webp](../../../assets/install-11/11-bypass-moboid.webp)
+
+**2. Installing the driver**
+
+Once you find the name, search up "(device name) drivers" on a separate device. From there, click on your manufacturers website and locate the networking drivers for download, usually labeled LAN, WLAN, wireless, Wi-Fi etc.
+
+Once you downloaded the files, simply transfer them to the USB and plug said USB into your main system. The USB should then pop up in file explorer, where you can then run the installer.
+
+### USB Tethering
+If the last 2 methods are not feasible, you can always use mobile USB tethering as a temporary pseudo-ethernet!
+
+> [!IMPORTANT] Important
+>
+> Due to the way Apple designs iOS and Windows compatibility, USB tethering isn't possible without the use of extra software.
